@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shubh Daga — management, business analysis, technology and leadership portfolio.">
+<title>Shubh Daga | Professional Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#18233b;--text:#edf2ff;--muted:#a9b5ce;--line:#293653;--accent:#78e0c3;--accent2:#8ea8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b2d4b 0,transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.contact a:hover,.btn:hover{border-color:var(--accent);color:var(--accent)}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}.links{display:flex;gap:20px;flex-wrap:wrap}.links a{font-size:.88rem;color:var(--muted)}.links a:hover{color:var(--accent)}
+.hero{padding:100px 0 78px;display:grid;grid-template-columns:1.4fr .8fr;gap:45px;align-items:center}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;letter-spacing:-.06em;margin:18px 0}h1 span{color:var(--accent)}.lead{font-size:1.15rem;color:var(--muted);max-width:690px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:var(--accent);color:#07131b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.profile-card{background:linear-gradient(145deg,#1b2944,#10182b);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 24px 70px #0005}.monogram{width:82px;height:82px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#091322;font-size:2rem;font-weight:900}.profile-card h3{margin:18px 0 4px;font-size:1.35rem}.profile-card p{margin:0;color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chip{border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:#cbd6ec;font-size:.8rem}
+section{padding:65px 0;border-top:1px solid #202c45}.section-head{margin-bottom:28px}.kicker{color:var(--accent);font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;font-weight:800}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px}.card h3{margin:0 0 7px;font-size:1.12rem}.card p{color:var(--muted);margin:7px 0}.meta{font-size:.84rem;color:var(--accent);font-weight:700}.timeline{display:grid;gap:14px}.timeline .card{border-left:3px solid var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.stat{background:#111a2d;border:1px solid var(--line);padding:17px;border-radius:14px}.stat strong{display:block;font-size:1.7rem;color:var(--accent)}.stat span{color:var(--muted);font-size:.83rem}
+.skillgrid{display:flex;flex-wrap:wrap;gap:10px}.skill{background:var(--panel2);border:1px solid var(--line);padding:9px 13px;border-radius:10px}
+.subtle{color:var(--muted);font-size:.9rem}
+.repo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.repo{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:23px;display:flex;flex-direction:column;min-height:205px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.repo:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 35px #0003}
+.repo h3{margin:0 0 14px;font-size:1.15rem;color:var(--text)}
+.repo p{color:var(--muted);margin:0 0 20px;flex:1}
+.repo-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--accent);font-size:.88rem}
+.contact{display:flex;flex-wrap:wrap;gap:12px}.contact a{background:var(--panel);border:1px solid var(--line);padding:13px 16px;border-radius:12px}
+footer{padding:30px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0}.links{display:none}.grid,.repo-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav"><a class="brand" href="#home">SHUBH<span>.</span></a><div class="links"><a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#case-study">NutriHealth Case Study</a><a href="#leadership">Leadership</a><a href="#certifications">Certifications</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<main>
+<header class="wrap hero" id="home">
+<div><div class="eyebrow">Management • Technology • Business Analysis</div><h1>Shubh<br><span>Daga.</span></h1>
+<p class="lead">A management student with a foundation in computer applications, interested in connecting analytical thinking, technology and business strategy to solve practical problems.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↓</a><a class="btn" href="mailto:shubhdaga030@gmail.com">Get in touch</a></div></div>
+<aside class="profile-card"><div class="monogram">SD</div><h3>Shubh Daga</h3><p>PGDM Candidate · BCA Graduate</p><div class="chips"><span class="chip">Business Analysis</span><span class="chip">Consulting</span><span class="chip">Research</span><span class="chip">Technology</span></div></aside>
+</header>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / Profile</div><h2>About me</h2><p>I bring together a computer applications background and management education, supported by hands-on exposure to consulting workflows, event execution and community initiatives.</p></div>
+<div class="grid"><article class="card"><h3>What I’m interested in</h3><p>Business and management, analytical problem-solving, proposal development, research, marketing and the practical use of technology in organisations.</p></article><article class="card"><h3>How I work</h3><p>With a collaborative mindset, structured analysis and a focus on clear communication. My experiences span cross-functional coordination, process review and community engagement.</p></article></div>
+<div class="stats"><div class="stat"><strong>300+</strong><span>Students supported through event coordination</span></div><div class="stat"><strong>480+</strong><span>Hours of NSS community service reported in CV</span></div><div class="stat"><strong>5+</strong><span>External colleges engaged for fest outreach</span></div></div></div></section>
+
+<section id="education"><div class="wrap"><div class="section-head"><div class="kicker">02 / Learning</div><h2>Education</h2><p>Academic journey across management and computer applications.</p></div>
+<div class="timeline">
+<div class="card"><div class="meta">2026 – Present · Currently Pursuing</div><h3>Post Graduate Diploma in Management (PGDM)</h3><p>Fortune Institute of International Business (FIIB)</p><p class="subtle">Currently pursuing the programme.</p></div>
+<div class="card"><div class="meta">2026 · CGPA 7.68</div><h3>Bachelor of Computer Applications (BCA)</h3><p>Graphic Era Deemed to be University, Dehradun</p></div>
+<div class="card"><div class="meta">2023 · 71.67%</div><h3>Class XII · CBSE</h3><p>Meritta Public School, Bijnor</p></div>
+<div class="card"><div class="meta">2021 · 63.33%</div><h3>Class X · CBSE</h3><p>Mount Litera Zee School, Bijnor</p></div></div></div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">03 / Industry exposure</div><h2>Internship experience</h2><p>Management consultancy experience focused on business development and proposal workflows.</p></div>
+<div class="card"><div class="meta">JANUARY – MARCH 2026 · DELHI</div><h3>Management Consultancy Intern</h3><p><strong>Maverick Quality Advisory Services Ltd.</strong></p><ul><li>Analysed business development and proposal workflows and developed recommendations to improve execution effectiveness.</li><li>Conducted structured gap analysis across opportunity, capture and proposal stages, supporting compliance and technical clarity.</li><li>Optimised proposal frameworks using the Shipley methodology to improve consistency in client-facing documentation.</li><li>Applied historical project and proposal data to support estimation accuracy and future forecasting.</li></ul>
+<p><strong>Internship Certificate:</strong> Successfully completed the Management Consultancy internship from 1 January to 30 March 2026. The certificate, issued by Maverick Quality Advisory Services Pvt. Ltd. on 5 April 2026, recognises the contribution to defining the Business Development Lifecycle using the Shipley concept.</p>
+</div></div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">04 / Practical work</div><h2>Projects & GitHub</h2><p>A selection of projects demonstrating my work across web development, application building and data analysis. Each project includes a short overview and a direct link to its GitHub repository.</p></div>
+<h3 style="margin:0 0 14px">Featured projects</h3>
+<div class="repo-grid">
+<a class="repo" href="https://github.com/shubh4-oss/Super-Store" target="_blank" rel="noopener noreferrer">
+<h3>Super-Store</h3><p>A retail-focused project exploring store data and business performance. Designed to present useful insights that can support sales, product and operational decisions.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/sky-forecast" target="_blank" rel="noopener noreferrer">
+<h3>Sky Forecast</h3><p>A weather forecasting application that brings weather information into a simple, accessible interface. Demonstrates working with weather data and presenting it clearly.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/SyntaxLab" target="_blank" rel="noopener noreferrer">
+<h3>SyntaxLab</h3><p>A coding-focused project built to practise and explore programming concepts. A space for experimenting with code and strengthening problem-solving skills.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/Certificate-generator" target="_blank" rel="noopener noreferrer">
+<h3>Certificate Generator</h3><p>A utility project designed to generate certificates through a streamlined workflow. Focuses on simplifying certificate creation and reducing repetitive manual work.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/wanderlust" target="_blank" rel="noopener noreferrer">
+<h3>Wanderlust</h3><p>A travel-oriented web application for exploring destinations and travel listings. Brings together a user-friendly browsing experience and travel discovery.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/Chit_Chatify" target="_blank" rel="noopener noreferrer">
+<h3>Chit Chatify</h3><p>A chat application concept focused on making digital conversations simple and accessible. Demonstrates the design and development of a communication interface.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/Amazon-clone" target="_blank" rel="noopener noreferrer">
+<h3>Amazon Clone</h3><p>An e-commerce interface inspired by a familiar online shopping experience. Demonstrates product presentation, page layout and core front-end development skills.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+<a class="repo" href="https://github.com/shubh4-oss/Seoul-Bike-Sharing-Data-Analysis" target="_blank" rel="noopener noreferrer">
+<h3>Seoul Bike Sharing Data Analysis</h3><p>A data analysis project using Seoul bike-sharing data to explore usage patterns and demand. Applies data exploration and visualisation to identify trends in bike rentals.</p><div class="repo-foot"><span>View project on GitHub ↗</span><span>Repository</span></div></a>
+</div>
+<div style="margin-top:22px"><a class="btn" href="https://github.com/shubh4-oss?tab=repositories" target="_blank" rel="noopener noreferrer">View all repositories on GitHub ↗</a></div>
+</div></section>
+
+
+<section id="case-study"><div class="wrap">
+<div class="section-head"><div class="kicker">05 / Featured academic project</div><h2>NutriHealth: Rush Hour, Under Control</h2>
+<p>A human–AI collaboration project focused on improving peak-hour restaurant operations through demand forecasting, order organisation, portion guidance and staff-led decisions.</p></div>
+
+<div class="card" style="margin-bottom:16px">
+ <div class="meta">GROUP ASSESSMENT · HUMAN + AI COLLABORATION · NUTRIHEALTH</div>
+ <h3>Project overview</h3>
+ <p>NutriHealth experiences weekday demand pressure, particularly from 4:00–6:00 pm after schools and colleges close. The project moved from identifying the operational problem to comparing possible interventions, proposing an AI-assisted workflow and presenting the NutriBuddy prototype to the business.</p>
+ <p class="subtle">The WIP 2 operational figures below are assumed estimates prepared for the academic exercise, not verified POS records or measured business results.</p>
+</div>
+
+<div class="stats">
+ <div class="stat"><strong>45 vs 36</strong><span>Estimated orders arriving per hour versus kitchen capacity</span></div>
+ <div class="stat"><strong>18 min</strong><span>Estimated rush-hour wait, compared with 6 minutes normally</span></div>
+ <div class="stat"><strong>1 in 8</strong><span>Estimated customers walking away during peak periods</span></div>
+</div>
+<div class="grid" style="margin-top:16px">
+ <article class="card"><div class="meta">PROBLEM ANALYSIS · WIP 2</div><h3>Where the delay happens</h3>
+ <p>The estimated 18-minute customer journey was broken down into a 4-minute queue, 1-minute order/payment, 8-minute wok wait, 3-minute cooking time and 2-minute packing/hand-over. The wok wait was identified as the largest bottleneck.</p>
+ <p><strong>Other concern:</strong> uneven quality was estimated at 15% of rush orders compared with 4% normally.</p></article>
+ <article class="card"><div class="meta">SOLUTION PROPOSAL · WIP 1</div><h3>Four practical interventions</h3>
+ <ul><li><strong>Rush-hour prediction:</strong> forecast busy periods using past orders and demand patterns.</li>
+ <li><strong>Smart order queue:</strong> prioritise and sequence orders to reduce bottlenecks.</li>
+ <li><strong>Portion control:</strong> use standard portion guidance to support consistent quality.</li>
+ <li><strong>Staff & prep planning:</strong> align preparation and staffing with expected demand.</li></ul></article>
+</div>
+
+<div class="card" style="margin-top:16px">
+ <div class="meta">PROCESS DESIGN · WIP 3</div><h3>How the proposed workflow operates</h3>
+ <div class="grid">
+  <div><p><strong>1. Input</strong><br>Past orders, current queue, kitchen capacity, menu and preparation time.</p></div>
+  <div><p><strong>2. Predict</strong><br>Estimate busy periods and flag likely demand peaks.</p></div>
+  <div><p><strong>3. Organise</strong><br>Sequence orders, suggest preparation batches and recommend staffing.</p></div>
+  <div><p><strong>4. Staff check</strong><br>Shift lead reviews suggestions; team can adjust or override them.</p></div>
+  <div><p><strong>5. Serve & learn</strong><br>Use portion guidance, serve customers and record waiting time and quality.</p></div>
+ </div>
+</div>
+
+<div class="grid" style="margin-top:16px">
+ <article class="card"><div class="meta">ALTERNATIVES EVALUATED</div><h3>Why a human + AI model?</h3>
+ <p>The team considered adding staff, building a fully custom AI system, using a manual queue/checklist and an AI-assisted rush workflow. Additional staff could add recurring cost; a fully custom AI solution was too complex for the first prototype; and a manual checklist remained reactive.</p>
+ <p>The AI-assisted workflow was selected for the MVP, with staff retaining final control over service decisions.</p></article>
+ <article class="card"><div class="meta">FINAL PROJECT · NUTRIBUDDY BOT</div><h3>Prototype and stakeholder response</h3>
+ <p>NutriBuddy was presented as a simple AI support tool using weekly order and waiting-time data to estimate demand and preparation needs. The shift lead and staff review every suggestion and remain able to adjust or override it.</p>
+ <p>The WIP 3 evidence includes the proposal email and a positive acceptance response from the NutriHealth team, which stated that the solution could help manage rush hours, reduce customer waiting time and maintain food freshness.</p>
+ </article>
+</div>
+
+<div class="card" style="margin-top:16px">
+ <div class="meta">LEARNING & CONTRIBUTION</div><h3>What this project demonstrates</h3>
+ <div class="skillgrid"><span class="skill">Business problem identification</span><span class="skill">Process analysis</span><span class="skill">Operational bottleneck analysis</span><span class="skill">Solution evaluation</span><span class="skill">Human–AI collaboration</span><span class="skill">Stakeholder communication</span><span class="skill">Prototype presentation</span></div>
+ <p class="subtle" style="margin-top:14px">The project evidence shows the team's research, proposal, prototype and stakeholder response. It does not establish measured post-implementation improvements or verified financial savings.</p>
+</div>
+
+<div class="actions" style="margin-top:22px;flex-wrap:wrap">
+ <a class="btn" href="https://gemini.google.com/gem/1bXKMppYMFx9orX6dOeo3DgRVdljV3304?usp=sharing" target="_blank" rel="noopener noreferrer">Explore NutriBuddy prototype ↗</a>
+</div>
+<p class="subtle" style="margin-top:12px">Project documentation represented: WIP 1 – NutriHealth solution proposal; WIP 2 – business problem and evidence; WIP 3 – research, elimination, analysis, final project and stakeholder acceptance.</p>
+</div></section>
+
+<section id="leadership"><div class="wrap"><div class="section-head"><div class="kicker">06 / Leadership & service</div><h2>Beyond the classroom</h2><p>Experiences in event management, teamwork, volunteering and community engagement.</p></div>
+<div class="grid">
+<div class="card"><div class="meta">2024–2025</div><h3>Event Manager · Traversal Club</h3><ul><li>Managed logistics and execution for 300+ students during the annual inter-college fest.</li><li>Partnered with 5+ external colleges to broaden outreach and participation.</li><li>Coordinated internal committees and volunteers across marketing and on-ground operations.</li></ul></div>
+<div class="card"><div class="meta">2023–2026</div><h3>National Service Scheme (NSS)</h3><ul><li>Completed 240+ hours of community service and earned NSS ‘B’ Certificate.</li><li>Completed an additional 240+ hours, including a 7-day Special Village Camp, and earned NSS ‘C’ Certificate.</li><li>Participated in health, education and cleanliness drives.</li><li>Received Uttarakhand RTO Certificate of Appreciation for road-safety awareness and recognition through “Inspiring Doon Youth”.</li></ul></div>
+<div class="card"><div class="meta">2025</div><h3>Social Internship · Jagat Bandhu Sewa Trust</h3><p>Completed a social internship focused on community service, social development and volunteer activities.</p></div>
+<div class="card"><div class="meta">School extracurricular</div><h3>Cricket</h3><p>Received a medal for sports performance and team participation at Shri Ram Public School.</p></div>
+</div></div></section>
+
+<section id="certifications"><div class="wrap"><div class="section-head"><div class="kicker">07 / Credentials</div><h2>Certifications & recognition</h2></div>
+<div class="grid">
+<div class="card"><div class="meta">2026</div><h3>Human Computer Interaction</h3><p>NPTEL · IIIT Delhi — user-centred design, usability evaluation, interface design and UX concepts.</p></div>
+<div class="card"><div class="meta">2026</div><h3>Best Research · AI Build: From Ideas to Impact</h3><p>Sankalp, 17–18 September 2026 — recognition for research methodology, analytical thinking, evidence-based insights and presentation of findings.</p></div>
+<div class="card"><div class="meta">2025</div><h3>Community Engagement and Social Responsibility</h3><p>SWAYAM — community engagement, social responsibility and community development.</p></div>
+<div class="card"><div class="meta">2024</div><h3>Marketing Management</h3><p>SWAYAM · IIM Bangalore — marketing strategy, consumer behaviour, market analysis and core marketing principles.</p></div>
+<div class="card"><h3>International Business and Finance</h3><p>LinkedIn Learning — corporate finance and international business.</p></div>
+
+<div class="card"><div class="meta">NOVEMBER 2026 · LINKEDIN LEARNING</div><h3>Supabase Essential Training</h3><p>Course completed on 19 November 2026 · Skills: Realtime Programming and PostgreSQL.</p></div>
+<div class="card"><div class="meta">NOVEMBER 2026 · LINKEDIN LEARNING</div><h3>GitHub Essential Training: 1 The Basics</h3><p>Course completed on 25 November 2026 · Skill: GitHub.</p></div>
+<div class="card"><div class="meta">NOVEMBER 2026 · LINKEDIN LEARNING</div><h3>Build with AI: LLM-Powered Applications with Streamlit</h3><p>Course completed on 25 November 2026 · Skills: AI Software Development, Streamlit and Artificial Intelligence (AI).</p></div>
+<div class="card"><div class="meta">DECEMBER 2026 · LINKEDIN LEARNING</div><h3>Accounting Foundations: Managerial Accounting</h3><p>Course completed on 2 December 2026 · Skill: Management Accounting.</p></div>
+
+</div></div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><div class="kicker">08 / Capabilities</div><h2>Skills & interests</h2></div>
+<h3>Skills</h3><div class="skillgrid"><span class="skill">C++</span><span class="skill">Web Development</span><span class="skill">Teamwork</span><span class="skill">Problem Solving</span><span class="skill">Analytical Thinking</span><span class="skill">Proposal Development</span><span class="skill">Research</span><span class="skill">Event Coordination</span></div>
+<h3 style="margin-top:28px">Interests</h3><div class="skillgrid"><span class="skill">Cars & Automobile Trends</span><span class="skill">Badminton</span><span class="skill">Skating</span></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">09 / Connect</div><h2>Let’s connect.</h2><p>For professional opportunities, collaboration or a conversation, feel free to reach out.</p></div>
+<div class="contact">
+<a href="mailto:shubhdaga030@gmail.com">✉ shubhdaga030@gmail.com</a>
+<a href="tel:+918864852728">☎ +91 88648 52728</a>
+<a href="https://www.linkedin.com/in/shubh-daga-087981322/" target="_blank" rel="noopener noreferrer" aria-label="Visit Shubh Daga's LinkedIn profile">LinkedIn Profile ↗<br><span class="subtle">linkedin.com/in/shubh-daga-087981322/</span></a>
+<a href="https://github.com/shubh4-oss" target="_blank" rel="noopener noreferrer" aria-label="Visit Shubh Daga's GitHub profile">GitHub Profile ↗<br><span class="subtle">github.com/shubh4-oss</span></a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Shubh Daga</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
